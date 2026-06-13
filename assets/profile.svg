@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">프로필 플레이스홀더</title>
+  <desc id="desc">세이지와 베이지 톤의 프로필 이미지 플레이스홀더</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f1e7" />
+      <stop offset="100%" stop-color="#dbe6d8" />
+    </linearGradient>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf8" />
+      <stop offset="100%" stop-color="#efe2d1" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" rx="46" fill="url(#bg)" />
+  <circle cx="160" cy="150" r="110" fill="#e7d8c4" opacity="0.65" />
+  <circle cx="740" cy="210" r="150" fill="#c6d5c5" opacity="0.55" />
+  <rect x="80" y="82" width="740" height="936" rx="36" fill="url(#panel)" stroke="#e6d9c9" stroke-width="4" />
+  <circle cx="450" cy="360" r="128" fill="#8fa58e" opacity="0.9" />
+  <path d="M250 840c0-118 88-214 200-214s200 96 200 214v54H250z" fill="#5a4635" opacity="0.92" />
+  <path d="M340 355c0-63 49-112 110-112s110 49 110 112-49 113-110 113-110-50-110-113z" fill="#5a4635" />
+  <rect x="144" y="908" width="612" height="2" fill="#e6d9c9" />
+  <text x="144" y="962" fill="#5a4635" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700" letter-spacing="4">PROFILE PLACEHOLDER</text>
+  <text x="144" y="1008" fill="#6f6a63" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="28">나중에 실제 사진으로 교체할 수 있습니다.</text>
+</svg>

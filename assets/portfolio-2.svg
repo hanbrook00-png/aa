@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">팀 프로젝트 발표 자료</title>
+  <desc id="desc">발표 슬라이드와 정리된 자료를 표현한 이미지</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f1e7" />
+      <stop offset="100%" stop-color="#efe0cc" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#bg)" />
+  <rect x="170" y="148" width="860" height="520" rx="34" fill="#fffdf9" stroke="#e6d9c9" stroke-width="4" />
+  <rect x="226" y="210" width="430" height="350" rx="24" fill="#5a4635" opacity="0.93" />
+  <path d="M722 250h228" stroke="#8fa58e" stroke-width="32" stroke-linecap="round" />
+  <path d="M722 330h188" stroke="#5a4635" stroke-width="22" stroke-linecap="round" opacity="0.26" />
+  <path d="M722 390h202" stroke="#5a4635" stroke-width="22" stroke-linecap="round" opacity="0.18" />
+  <path d="M722 454h152" stroke="#5a4635" stroke-width="22" stroke-linecap="round" opacity="0.22" />
+  <rect x="722" y="520" width="146" height="20" rx="10" fill="#8fa58e" opacity="0.55" />
+  <circle cx="970" cy="170" r="78" fill="#dbe6d8" opacity="0.92" />
+  <circle cx="250" cy="760" r="120" fill="#e7d8c4" opacity="0.62" />
+  <text x="170" y="784" fill="#5a4635" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="40" font-weight="700">팀 프로젝트 발표 자료</text>
+  <text x="170" y="826" fill="#6f6a63" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24">Research • Storytelling • Presentation</text>
+</svg>

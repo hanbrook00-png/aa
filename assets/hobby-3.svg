@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">음악 감상</title>
+  <desc id="desc">음악과 리듬을 표현한 이미지</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf5ed" />
+      <stop offset="100%" stop-color="#dbe6d8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#bg)" />
+  <circle cx="266" cy="224" r="126" fill="#eadbc8" opacity="0.84" />
+  <circle cx="938" cy="682" r="150" fill="#dbe6d8" opacity="0.82" />
+  <path d="M414 242v324c0 52-38 98-90 106-68 10-126-34-126-96 0-60 56-106 122-96 14 2 30 8 38 12V328l354-78v290c0 52-38 98-90 106-68 10-126-34-126-96 0-60 56-106 122-96 14 2 30 8 38 12V270z" fill="#5a4635" opacity="0.9" />
+  <path d="M794 324c60 18 116 56 162 104 46 48 82 102 108 164" fill="none" stroke="#8fa58e" stroke-width="22" stroke-linecap="round" />
+  <path d="M848 266c52 16 102 46 144 88 42 42 76 88 100 140" fill="none" stroke="#8fa58e" stroke-width="16" stroke-linecap="round" opacity="0.7" />
+  <text x="144" y="784" fill="#5a4635" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="46" font-weight="700">음악 감상</text>
+  <text x="144" y="836" fill="#6f6a63" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24">Music • Focus • Energy</text>
+</svg>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="홍길동의 자기소개서, 포트폴리오, 취미를 한 번에 볼 수 있는 개인 브랜딩 홈페이지입니다."
+    />
+    <title>홍길동 | 개인 브랜딩 홈페이지</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="홈으로 이동">
+          <span class="brand-mark" aria-hidden="true">HG</span>
+          <span class="brand-text" data-slot="brand-name">홍길동</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="메뉴 열기"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+          <a href="#home" data-nav-link>홈</a>
+          <a href="#intro" data-nav-link>자기소개서</a>
+          <a href="#portfolio" data-nav-link>포트폴리오</a>
+          <a href="#hobbies" data-nav-link>취미</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="home" data-section>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">PERSONAL BRANDING</p>
+            <h1 class="hero-title" data-slot="name">홍길동</h1>
+            <p class="hero-tagline" data-slot="tagline">
+              사람과 경험을 연결하는 따뜻한 문제 해결자입니다.
+            </p>
+            <p class="hero-description" data-slot="hero-description">
+              저의 이력, 작업물, 관심사를 한눈에 볼 수 있도록 정리한 개인
+              공간입니다.
+            </p>
+
+            <ul class="keyword-list" data-render="keywords" aria-label="핵심 키워드"></ul>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#intro">자기소개 보기</a>
+              <a class="button button-secondary" href="#portfolio">포트폴리오 보기</a>
+            </div>
+          </div>
+
+          <div class="hero-panel reveal">
+            <article class="feature-card portrait-card">
+              <div class="portrait-wrap">
+                <img
+                  class="portrait-image"
+                  data-slot="profile-image"
+                  src="assets/profile.svg"
+                  alt="프로필 사진"
+                />
+              </div>
+
+              <div class="feature-copy">
+                <p class="feature-label">CURRENT FOCUS</p>
+                <p class="feature-text" data-slot="focus-message">
+                  배우고 기록한 내용을 결과물로 연결하는 과정에 집중하고 있습니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="feature-card insight-card">
+              <p class="feature-label">KEYWORDS</p>
+              <div class="mini-pill-list" data-render="keyword-pills"></div>
+              <p class="insight-note">
+                나중에 실제 사진과 텍스트를 쉽게 바꿀 수 있도록 데이터 중심으로
+                구성했습니다.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="intro" data-section>
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">ABOUT</p>
+            <h2>차분하게 배우고 끝까지 만드는 사람입니다.</h2>
+            <p class="section-description">
+              실제 사진과 이력 정보가 들어갈 자리를 먼저 잡아두고, 나중에 손쉽게
+              교체할 수 있는 구조로 만들었습니다.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="about-media reveal">
+              <div class="about-photo-frame">
+                <img
+                  data-slot="profile-image-secondary"
+                  src="assets/profile.svg"
+                  alt="프로필 사진"
+                />
+              </div>
+              <div class="about-photo-note">
+                <strong>Profile Placeholder</strong>
+                <p>
+                  <code>assets/profile.svg</code>만 실제 사진으로 교체하면 같은
+                  레이아웃을 그대로 사용할 수 있습니다.
+                </p>
+              </div>
+            </article>
+
+            <div class="about-copy reveal">
+              <div class="rich-text" data-render="bio"></div>
+
+              <div class="about-panels">
+                <article class="content-panel">
+                  <div class="panel-heading">
+                    <p class="eyebrow">TIMELINE</p>
+                    <h3>핵심 이력</h3>
+                  </div>
+                  <ul class="timeline-list" data-render="timeline"></ul>
+                </article>
+
+                <article class="content-panel">
+                  <div class="panel-heading">
+                    <p class="eyebrow">STRENGTHS</p>
+                    <h3>강점</h3>
+                  </div>
+                  <ul class="strength-list" data-render="strengths"></ul>
+                </article>
+              </div>
+
+              <div class="about-actions">
+                <a class="button button-primary" data-slot="email-link" href="mailto:hello@example.com">
+                  연락하기
+                </a>
+                <a class="button button-tertiary" href="#portfolio">포트폴리오로 이동</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="portfolio" data-section>
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">PORTFOLIO</p>
+            <h2>정리된 생각이 결과물로 이어진 작업들</h2>
+            <p class="section-description">
+              제목, 설명, 역할, 성과를 카드 안에 함께 담아 처음 보는 사람도
+              빠르게 이해할 수 있게 구성했습니다.
+            </p>
+          </div>
+
+          <div class="card-grid portfolio-grid" data-render="portfolio"></div>
+        </div>
+      </section>
+
+      <section class="section" id="hobbies" data-section>
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">HOBBIES</p>
+            <h2>저를 조금 더 입체적으로 보여주는 시간들</h2>
+            <p class="section-description">
+              취미도 성향과 사고방식을 보여주는 중요한 단서가 되도록 간결한 카드
+              형식으로 정리했습니다.
+            </p>
+          </div>
+
+          <div class="card-grid hobby-grid" data-render="hobbies"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-inner reveal">
+        <div>
+          <p class="eyebrow">CONTACT</p>
+          <h2 class="footer-title" data-slot="footer-message">
+            함께 성장할 기회를 기다리고 있습니다.
+          </h2>
+        </div>
+
+        <div class="footer-meta">
+          <a class="footer-email" data-slot="footer-email" href="mailto:hello@example.com">
+            hello@example.com
+          </a>
+          <p class="footer-copy" data-slot="copyright">
+            © 2026 Hong Gil-dong. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">문제 해결 사례 정리</title>
+  <desc id="desc">문제 분석과 해결 과정을 표현한 이미지</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f0e5" />
+      <stop offset="100%" stop-color="#ebe0d2" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#bg)" />
+  <circle cx="230" cy="188" r="110" fill="#dbe6d8" opacity="0.9" />
+  <circle cx="980" cy="716" r="140" fill="#eadbc8" opacity="0.72" />
+  <rect x="170" y="150" width="860" height="540" rx="34" fill="#fffefb" stroke="#e6d9c9" stroke-width="4" />
+  <path d="M304 270h224" stroke="#5a4635" stroke-width="30" stroke-linecap="round" opacity="0.18" />
+  <path d="M304 344h366" stroke="#5a4635" stroke-width="22" stroke-linecap="round" opacity="0.14" />
+  <path d="M304 406h288" stroke="#5a4635" stroke-width="22" stroke-linecap="round" opacity="0.12" />
+  <rect x="304" y="492" width="164" height="56" rx="22" fill="#8fa58e" />
+  <path d="M730 260c58-74 175-84 247-22 72 62 75 180 7 250-68 70-181 70-250 2-68-68-70-177-4-246" fill="none" stroke="#5a4635" stroke-width="30" stroke-linecap="round" opacity="0.88" />
+  <path d="M820 384l54 54 108-124" fill="none" stroke="#8fa58e" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="170" y="792" fill="#5a4635" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="40" font-weight="700">문제 해결 사례 정리</text>
+  <text x="170" y="834" fill="#6f6a63" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24">Analysis • Solution • Outcome</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">산책</title>
+  <desc id="desc">산책하는 시간을 표현한 이미지</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbf6ef" />
+      <stop offset="100%" stop-color="#d9e4d6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#bg)" />
+  <circle cx="902" cy="178" r="96" fill="#f2e2cf" />
+  <path d="M0 630c160-34 274-118 396-118 168 0 190 108 336 108 124 0 194-78 468-78v358H0z" fill="#8fa58e" opacity="0.9" />
+  <path d="M0 734c192 0 274-102 412-102 182 0 242 118 434 118 126 0 196-68 354-68v218H0z" fill="#5a4635" opacity="0.18" />
+  <path d="M498 676c26-30 52-60 78-90 54 40 108 80 162 120" fill="none" stroke="#fffefb" stroke-width="18" stroke-linecap="round" />
+  <text x="108" y="154" fill="#5a4635" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="46" font-weight="700">산책</text>
+  <text x="108" y="206" fill="#6f6a63" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24">Walk • Reflection • Reset</text>
+</svg>

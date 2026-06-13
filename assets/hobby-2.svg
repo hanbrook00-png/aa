@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">사진 찍기</title>
+  <desc id="desc">카메라와 일상 기록을 표현한 이미지</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f1e7" />
+      <stop offset="100%" stop-color="#ece1d0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#bg)" />
+  <rect x="204" y="230" width="792" height="438" rx="42" fill="#fffefb" stroke="#e6d9c9" stroke-width="4" />
+  <rect x="276" y="186" width="180" height="72" rx="24" fill="#8fa58e" />
+  <rect x="286" y="314" width="638" height="268" rx="34" fill="#5a4635" opacity="0.12" />
+  <circle cx="606" cy="448" r="122" fill="#8fa58e" />
+  <circle cx="606" cy="448" r="72" fill="#fffefb" opacity="0.9" />
+  <circle cx="860" cy="330" r="24" fill="#5a4635" opacity="0.36" />
+  <circle cx="170" cy="738" r="110" fill="#dbe6d8" opacity="0.74" />
+  <text x="204" y="782" fill="#5a4635" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="46" font-weight="700">사진 찍기</text>
+  <text x="204" y="834" fill="#6f6a63" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24">Capture • Observe • Record</text>
+</svg>
